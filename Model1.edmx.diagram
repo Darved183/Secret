@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="ec56ef5f7180430cb9f0c34e1b91dfcd" Name="Diagram1">
+        <EntityTypeShape EntityType="DemoBaseModel.Category" Width="1.5" PointX="0.75" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Manufacturer" Width="1.5" PointX="0.75" PointY="5.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Order" Width="1.5" PointX="3" PointY="15.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Pickup" Width="1.5" PointX="0.75" PointY="13.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.ProductOrder" Width="1.5" PointX="5.25" PointY="2.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Role" Width="1.5" PointX="1.5" PointY="22" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Status" Width="1.5" PointX="0.75" PointY="16.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Supplier" Width="1.5" PointX="0.75" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.Unit" Width="1.5" PointX="0.75" PointY="10.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DemoBaseModel.User" Width="1.5" PointX="0.75" PointY="18.5" IsExpanded="true" />
+        <AssociationConnector Association="DemoBaseModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Order_Pickup" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_ProductOrder_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_Product_Unit" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_ProductOrder_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="DemoBaseModel.FK_User_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
